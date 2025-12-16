@@ -1,0 +1,167 @@
+{
+  "project_info": {
+    "project_number": "459111014458",
+    "firebase_url": "https://watchingfilm-91b03-default-rtdb.firebaseio.com",
+    "project_id": "watchingfilm-91b03",
+    "storage_bucket": "watchingfilm-91b03.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459111014458:android:55c013d1c05f4dae869503",
+        "android_client_info": {
+          "package_name": "com.example.admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "459111014458-3nigmkmf91fudr4p2d440a4v3d3qhsqg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.admin",
+            "certificate_hash": "8052290f2cce83f1383b5b096f82bec9df682316"
+          }
+        },
+        {
+          "client_id": "459111014458-h99n35ng5fdpafo575u3ipjananio44d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYvgVq1bxeOuhvYTaIACZNWw8e_bTbueo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "459111014458-h99n35ng5fdpafo575u3ipjananio44d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459111014458:android:7a5c2dad406dd201869503",
+        "android_client_info": {
+          "package_name": "com.example.doancoso3"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "459111014458-5rrvvtevf5jo1c4cv07r0dnu9orbol4k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.doancoso3",
+            "certificate_hash": "8052290f2cce83f1383b5b096f82bec9df682316"
+          }
+        },
+        {
+          "client_id": "459111014458-nmpo7703ita7ror6avbiolgsacvdguuc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.doancoso3",
+            "certificate_hash": "3f100f83248154ca85c7d494750c425d4cb53947"
+          }
+        },
+        {
+          "client_id": "459111014458-h99n35ng5fdpafo575u3ipjananio44d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYvgVq1bxeOuhvYTaIACZNWw8e_bTbueo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "459111014458-h99n35ng5fdpafo575u3ipjananio44d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459111014458:android:6dae1152ca70f5dd869503",
+        "android_client_info": {
+          "package_name": "com.example.watch_films"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "459111014458-6hudesgq9qvs75b0roogq43ahcdp6ige.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.watch_films",
+            "certificate_hash": "b8e602e49580268a2e8c6925679c27f2ae129fce"
+          }
+        },
+        {
+          "client_id": "459111014458-h99n35ng5fdpafo575u3ipjananio44d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYvgVq1bxeOuhvYTaIACZNWw8e_bTbueo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "459111014458-h99n35ng5fdpafo575u3ipjananio44d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459111014458:android:ee6595e06ecc84be869503",
+        "android_client_info": {
+          "package_name": "com.ttdn.bhtv"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "459111014458-3t6c9ph3ua3mc5mgaror4061firk011j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ttdn.bhtv",
+            "certificate_hash": "8052290f2cce83f1383b5b096f82bec9df682316"
+          }
+        },
+        {
+          "client_id": "459111014458-h99n35ng5fdpafo575u3ipjananio44d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYvgVq1bxeOuhvYTaIACZNWw8e_bTbueo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "459111014458-h99n35ng5fdpafo575u3ipjananio44d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
